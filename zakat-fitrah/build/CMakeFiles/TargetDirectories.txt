@@ -1,0 +1,3 @@
+/home/rakha/zakat-fitrah/build/CMakeFiles/Zakat-Fitrah.dir
+/home/rakha/zakat-fitrah/build/CMakeFiles/edit_cache.dir
+/home/rakha/zakat-fitrah/build/CMakeFiles/rebuild_cache.dir
